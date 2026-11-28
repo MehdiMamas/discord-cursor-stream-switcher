@@ -1,6 +1,6 @@
 # Cursor Stream Switcher
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/discord-cursor-stream-switcher/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/discord-cursor-stream-switcher)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/discord-cursor-stream-switcher/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/discord-cursor-stream-switcher) [![codecov](https://codecov.io/gh/MehdiMamas/discord-cursor-stream-switcher/graph/badge.svg)](https://codecov.io/gh/MehdiMamas/discord-cursor-stream-switcher) [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17260/badge)](https://www.bestpractices.dev/projects/17260)
 
 Share one screen in Discord, and it always shows the monitor your mouse is on.
 
