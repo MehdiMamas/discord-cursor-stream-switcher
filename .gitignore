@@ -2,3 +2,6 @@
 /.autopilot
 /dist
 *.key
+
+coverage/
+lcov.info
