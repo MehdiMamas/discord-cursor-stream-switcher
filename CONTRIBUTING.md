@@ -21,6 +21,7 @@ cargo test --locked
 - `rustfmt.toml` sets the line width to 110.
 - Do not change the update signing or verification flow without opening an issue first.
 - Describe what changed and how you tested it in the pull request.
+- New functionality must come with automated tests in the test suite.
 
 Questions and ideas are welcome in Discussions. Please report security problems as described in
 [SECURITY.md](SECURITY.md).
