@@ -54,5 +54,5 @@ codegen-units = 1
 strip = true
 
 [dev-dependencies]
-minisign = "0.10.0"
+minisign = "0.11.0"
 sha2 = "0.11.0"
